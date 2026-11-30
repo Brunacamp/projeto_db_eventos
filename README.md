@@ -23,7 +23,7 @@ Scripts SQL utilizados no projeto:
 - 05_dtl_testes.sql — Testes e validações.
 
 ### 03_evidencias
-ADICONAR LINK DO VIDEO
+Link do vídeo demonstrativo. 
 
 ## Tecnologias Utilizadas
 
