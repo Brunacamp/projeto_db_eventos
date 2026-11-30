@@ -36,6 +36,7 @@ ADICONAR LINK DO VIDEO
 - Bruna Campos Campelo - RGM 11261103832
 - Patrícia Coutinho Cavalcante - RGM 11261100608
 - Marcela Aparecida Luciano Lucas - RGM 11261105783
+- Nicolly Souza Silva Bispo Da luz - RGM 11261104486
 
 ## Professor
 
